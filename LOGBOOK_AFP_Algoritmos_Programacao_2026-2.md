@@ -110,10 +110,10 @@ Atualize a cada commit (troque ⬜ por ✅).
 | 1 | Registros dos Ciclos 01, 02, 03 e 04 | 16/11 | ✅ | ✅ |
 | 1 | Campo 01 — Instrumento de entrada | 16/11 | ✅ | ✅ |
 | 1 | Campo 02 — Aprofundamento | 16/11 | ✅ | ✅ |
-| 2 | Registros dos Ciclos 05, 06, 07 e 08 | 21/11 | ⬜ | ⬜ |
+| 2 | Registros dos Ciclos 05, 06, 07 e 08 | 21/11 | ✅ | ✅ |
 | 2 | Checkpoint Conceitual | 21/11 | ⬜ | ⬜ |
-| 2 | Campo 03 — Execução e desvios | 21/11 | ⬜ | ⬜ |
-| 2 | Campo 04 — Interação com IA | 21/11 | ⬜ | ⬜ |
+| 2 | Campo 03 — Execução e desvios | 21/11 | ✅ | ✅ |
+| 2 | Campo 04 — Interação com IA | 21/11 | ✅ | ✅ |
 | 3 | Registros dos Ciclos 09, 10, 11 e 12 | 26/11 | ⬜ | ⬜ |
 | 3 | Campo 05 — Revisão por pares nº 1 e nº 2 | 26/11 | ⬜ | ⬜ |
 | 3 | Campo 06 — Próximos passos | 26/11 | ⬜ | ⬜ |
@@ -307,11 +307,11 @@ Cada ciclo tem sua própria seção abaixo, já com o modelo. Se precisar de esp
 > ⚠️ O prazo cai num **sábado**: planeje terminar na sexta. Os campos do Ciclo 03 (Checkpoint, 03 e 04) aparecem **primeiro**, porque são a base da investigação.
 
 **Checklist do Grupo 2**
-- [ ] Checkpoint Conceitual feito conforme orientação do professor (20 min, sem consulta)
-- [ ] Campo 03: 2 achados com objeto, 1 desvio com causa técnica, 1 decisão com fonte
-- [ ] Campo 04: ferramenta, pergunta íntegra, resumo, o que aceitei e o que questionei
-- [ ] Registros dos Ciclos 05, 06, 07 e 08 com os 7 itens (devolutiva da P1 no ciclo 06)
-- [ ] Commits no GitHub e painel atualizado
+- [✓] Checkpoint Conceitual feito conforme orientação do professor (20 min, sem consulta)
+- [✓] Campo 03: 2 achados com objeto, 1 desvio com causa técnica, 1 decisão com fonte
+- [✓] Campo 04: ferramenta, pergunta íntegra, resumo, o que aceitei e o que questionei
+- [✓] Registros dos Ciclos 05, 06, 07 e 08 com os 7 itens (devolutiva da P1 no ciclo 06)
+- [✓] Commits no GitHub e painel atualizado
 
 ## 🟠 CICLO 03 (campos) — 26/08 — Checkpoint, Campo 03 e Campo 04
 
@@ -389,42 +389,42 @@ Cada ciclo tem sua própria seção abaixo, já com o modelo. Se precisar de esp
 *AV Qualis — Grupo 2 | Sábado 21/11, 23h59*
 
 **3a. O que descobri que mudou minha compreensão do problema (mínimo 2 achados, com objeto de conhecimento associado):**
-1. _…_ — *Objeto de conhecimento:* _…_
-2. _…_ — *Objeto de conhecimento:* _…_
+1. _Digitar um valor incoerente com o campo (como "doze quilos" onde se espera número) faz o programa quebrar com ValueError. É preciso validar antes de converter._ — *Objeto de conhecimento:* _tipos de dados, conversão de tipo e validação de entrada._
+2. _O elif testa uma nova condição, e o else não tem condição e cobre o que sobrou. _ — *Objeto de conhecimento:* _estruturas condicionais (if/elif/else)._
 3. _…_ *(opcional)*
 
 **3b. Desvio em relação ao Campo 02 (ao menos 1 — causa técnica):**
-- **Desvio:** _…_
-- **Causa técnica:** _…_
+- **Desvio:** _a primeira versão do CRUD usava listas para guardar os exercícios, mas eu só podia usar variáveis, laços e condicionais, então tive de mudar a forma de guardar os dados._
+- **Causa técnica:** _sem listas, não dá para guardar vários registros em variáveis separadas. Foi preciso reunir todos em uma única variável de texto e percorrê-la com um laço for._
 
 **3c. Decisão de ajuste (ao menos 1) com justificativa e fonte:**
-- **Decisão:** _…_
-- **Fonte:** _…_
+- **Decisão:** _guardar os exercícios em uma única variável de texto (banco), com campos separados por | e registros terminados em ;, percorrida com for._
+- **Fonte:** _regra do professor (só variáveis, laços e condicionais) e auxílio do Claude (IA), em 16/11._
 
-**Objeto de conhecimento mobilizado nesta decisão:** _…_
+**Objeto de conhecimento mobilizado nesta decisão:** _variáveis de texto (str), laços de repetição (for) e concatenação._
 
 ### 🧩 CAMPO 04 — Interação com IA
 *AV Qualis — Grupo 2 | Sábado 21/11, 23h59 | OBRIGATÓRIO*
 
 > **Obrigatório e avaliado. Print sem análise crítica = devolução imediata. Reproduzir a IA sem questionamento = reprovado.**
 
-**4a. Ferramenta:** _…_  **Data:** _DD/MM/AAAA_
+**4a. Ferramenta:** _Claude_  **Data:** _03/11/3026_
 
 **4b. Pergunta formulada (transcrita integralmente):**
 
-> _…_
+> _preciso de um codigo em python somente com for, if, else, elsif e variaveis, um crud sobre exercicios de academia, me faca perguntas qualquer coisa, porem não quero o código pronto, me explique como fazer passo a passo_
 
 **4c. Resposta da IA (resumida em parágrafo):**
 
-> _…_
+> _O Claude me fez perguntas sobre o projeto e depois explicou como eu poderia montar o código. Na explicação, ele indicou o uso de listas._
 
 **4d. O que aceitei — com referência ao objeto de conhecimento do componente:**
 
-> _…_
+> _Aceitei os laços de repetição (while para manter o menu e for para percorrer os dados), ligados ao objeto de conhecimento "laços de repetição"._
 
 **4e. O que questionei ou descartei — com argumento técnico ou fonte:**
 
-> _…_
+> _Questionei o uso de listas, porque eu só podia usar variáveis, laços e condicionais, e a indicação do Claude não respeitava essa restrição. Mantive inicialmente a primeira versão, com listas, e depois corrigi para usar apenas variáveis. A versão do repositório guarda os exercícios em uma única variável de texto (banco), com campos separados por | e registros terminados em ;, e um laço for percorre os caracteres para ler, atualizar e remover. Essa correção foi feita em 16/11, com o auxílio do Claude._
 
 ## 🟠 CICLO 05 — 09/09 — Condicionais aninhadas e operadores lógicos
 
@@ -439,13 +439,13 @@ Cada ciclo tem sua própria seção abaixo, já com o modelo. Se precisar de esp
 </details>
 
 #### Registro do Ciclo 05 — 09/09
-1. **Desafio do ciclo (em 1 frase):** _…_
-2. **O que implementei (commits / arquivos / links):** _…_
-3. **Objeto(s) de conhecimento mobilizado(s):** _…_
-4. **Desvio ou erro encontrado + causa técnica:** _…_
-5. **Decisão de ajuste + fonte:** _…_
-6. **Feedback recebido e o que mudei:** _…_
-7. **Próximo passo:** _…_
+1. **Desafio do ciclo (em 1 frase):** _Combinar condições com operadores lógicos e condicionais aninhadas._
+2. **O que implementei (commits / arquivos / links):** _Condicionais aninhadas no CRUD (if len(nomes) == 0 / else com if valido dentro) e o operador and para conferir se o número escolhido está na lista (pos >= 0 and pos < len(nomes))._
+3. **Objeto(s) de conhecimento mobilizado(s):** _Condicionais aninhadas; operadores lógicos (and) e de pertinência (not in). Caso de teste: entrada 9 na atualização, com 2 exercícios → esperado "Número fora da lista." → obtido "Número fora da lista." (testado em 21/11). Entrada x → esperado "Digite um número válido." → obtido o mesmo._
+4. **Desvio ou erro encontrado + causa técnica:** _Ao testar em 21/11, percebi que a validação cobria só o número escolhido no menu, e séries, repetições e carga aceitavam qualquer texto. Causa: esses campos ficavam como str, sem verificação._
+5. **Decisão de ajuste + fonte:** _Aulas do professor e IA._
+6. **Feedback recebido e o que mudei:** _Não houve feedback._
+7. **Próximo passo:** _Estudar os laços de repetição._
 
 ## 🟠 CICLO 06 — 30/09 — Devolutiva da P1 + repetição: `for`, `while`, `break`, `continue`
 
@@ -459,13 +459,13 @@ Cada ciclo tem sua própria seção abaixo, já com o modelo. Se precisar de esp
 </details>
 
 #### Registro do Ciclo 06 — 30/09
-1. **Desafio do ciclo (em 1 frase):** _…_
-2. **O que implementei (commits / arquivos / links):** _…_
-3. **Objeto(s) de conhecimento mobilizado(s):** _…_
-4. **Desvio ou erro encontrado + causa técnica:** _…_
-5. **Decisão de ajuste + fonte:** _…_
-6. **Feedback recebido (inclui devolutiva da P1) e o que mudei:** _…_
-7. **Próximo passo:** _…_
+1. **Desafio do ciclo (em 1 frase):** _Usar o while de maneira correta para manter o menu ativo, com o for como apoio._
+2. **O que implementei (commits / arquivos / links):** _Um while rodando que mantém o menu até o usuário sair (rodando = False) e for i in range(len(nomes)) para listar os exercícios._
+3. **Objeto(s) de conhecimento mobilizado(s):** _Laço while e condição de parada; laço for com range; for dentro de while._
+4. **Desvio ou erro encontrado + causa técnica:** _Tive um laço infinito. A condição do laço era sempre verdadeira e nada dentro dele a tornava falsa, então ele nunca parava._
+5. **Decisão de ajuste + fonte:** _Usei while para o menu e for como suporte. Fonte: videoaula do Curso em Vídeo._
+6. **Feedback recebido (inclui devolutiva da P1) e o que mudei:** _Não houve feedback. _
+7. **Próximo passo:** _Guardar os dados dos exercícios em variáveis e percorrê-los._
 
 ## 🟠 CICLO 07 — 07/10 — Listas: armazenamento e iteração
 
@@ -479,13 +479,13 @@ Cada ciclo tem sua própria seção abaixo, já com o modelo. Se precisar de esp
 </details>
 
 #### Registro do Ciclo 07 — 07/10
-1. **Desafio do ciclo (em 1 frase):** _…_
-2. **O que implementei (commits / arquivos / links):** _…_
-3. **Objeto(s) de conhecimento mobilizado(s):** _…_
-4. **Desvio ou erro encontrado + causa técnica:** _…_
-5. **Decisão de ajuste + fonte:** _…_
-6. **Feedback recebido e o que mudei:** _…_
-7. **Próximo passo:** _…_
+1. **Desafio do ciclo (em 1 frase):** _Guardar os dados dos exercícios em variáveis e percorrê-los._
+2. **O que implementei (commits / arquivos / links):** _Guardei os dados em variáveis, uma para cada campo, que na primeira versão eram listas paralelas, e as percorri com for. Na versão atual do repositório, tudo foi reunido em uma única variável de texto (banco)._
+3. **Objeto(s) de conhecimento mobilizado(s):** _Variáveis; listas (armazenamento e iteração); for com range; variável de texto percorrida com for._
+4. **Desvio ou erro encontrado + causa técnica:** _Não houve_
+5. **Decisão de ajuste + fonte:** _Guardar os campos de cada exercício em variáveis paralelas e percorrê-las com for. Fonte: aulas do professor e IA._
+6. **Feedback recebido e o que mudei:** _Não houve feedback._
+7. **Próximo passo:** _Fazer a busca de um exercício específico._
 
 ## 🟠 CICLO 08 — 14/10 — Busca/consulta e introdução a dicionários e matrizes
 
@@ -500,13 +500,13 @@ Cada ciclo tem sua própria seção abaixo, já com o modelo. Se precisar de esp
 </details>
 
 #### Registro do Ciclo 08 — 14/10
-1. **Desafio do ciclo (em 1 frase):** _…_
-2. **O que implementei (commits / arquivos / links):** _…_
-3. **Objeto(s) de conhecimento mobilizado(s):** _…_
-4. **Desvio ou erro encontrado + causa técnica:** _…_
-5. **Decisão de ajuste + fonte:** _…_
-6. **Feedback recebido e o que mudei:** _…_
-7. **Próximo passo:** _…_
+1. **Desafio do ciclo (em 1 frase):** _Fazer a consulta dos exercícios cadastrados, mostrando os dados de cada um na tela._
+        2. **O que implementei (commits / arquivos / links):** _A opção Listar do CRUD, que percorre todos os exercícios com for i in range(len(nomes)) e mostra posição, nome, grupo, séries x repetições e carga. Também uso a consulta por posição para escolher o exercício na atualização e na remoção._
+3. **Objeto(s) de conhecimento mobilizado(s):** _Consulta (Read do CRUD); iteração com for e range; índice; len(); concatenação de textos para montar a saída. A busca por nome ainda não foi implementada, e a lacuna do Campo 01 continua aberta._
+4. **Desvio ou erro encontrado + causa técnica:** _Não houve._
+5. **Decisão de ajuste + fonte:** _Mostrar os exercícios numerados para o usuário escolher pela posição. Fonte: estudo com apoio de IA.
+6. **Feedback recebido e o que mudei:** _Não houve._
+7. **Próximo passo:** _Implementar a busca de um exercício pelo nome._
 
 ---
 
