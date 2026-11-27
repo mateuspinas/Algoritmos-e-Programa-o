@@ -645,25 +645,24 @@ Cada ciclo tem sua própria seção abaixo, já com o modelo. Se precisar de esp
 ### 🧩 CAMPO 06 — Próximos passos para a defesa
 *AV Qualis — Grupo 3 | Individual | Quinta 26/11, 23h59*
 
-**6a. Decisão técnica que defendo com plena autonomia — o que aprendi que é exclusivamente meu e não consigo transferir para nenhum colega:**
+**6a. Decisão técnica que defendo com plena autonomia:**
 
-> _…_
+> Validar a entrada antes de converter: um `for letra in escolha` confere cada caractere e só depois uso `int()`. Consigo explicar cada parte e por que isso evita o `ValueError`.
 
 **6b. Lacuna técnica e plano de ação para saná-la:**
 
-- **Lacuna:** _…_
-- **Plano de ação (passos e datas):** _…_
+- **Lacuna:** não implementei a busca de um exercício por nome.
+- **Plano de ação (passos e datas):** 1) estudar como percorrer o texto do `banco` procurando um nome, até 29/11; 2) implementar a opção Buscar com `for` e `if`, até 01/12; 3) testar com nomes existentes e inexistentes, até 02/12.
 
-**6c. Pergunta que a banca pode fazer — com resposta fundamentada (mínimo 5 linhas):**
+**6c. Pergunta que a banca pode fazer — com resposta fundamentada:**
 
-- **Pergunta:** _…_
+- **Pergunta:** Por que validar antes de converter com `int()` ou `float()`?
 - **Resposta:**
 
-> _…_
+> O `input()` devolve sempre texto. Se o usuário digita algo que não é número, `int()` ou `float()` quebra com `ValueError`. Por isso um `for` confere cada caractere e um `if` decide se o dado pode ser convertido. Só depois converto. Assim o programa não quebra e o usuário recebe um aviso.
 
-**Objeto de conhecimento mobilizado:** _…_
-**Fonte:** _…_
-
+**Objeto de conhecimento mobilizado:** tipos de dados e validação de entrada.
+**Fonte:** aulas do professor e documentação do Python.
 ## 🔵 CICLO 12 — 11/11 — Refatoração e qualidade de código
 
 <details>
@@ -680,92 +679,50 @@ Cada ciclo tem sua própria seção abaixo, já com o modelo. Se precisar de esp
 </details>
 
 #### Registro do Ciclo 12 — 11/11
-1. **Desafio do ciclo (em 1 frase):** _…_
-2. **O que implementei (commits / arquivos / links):** _…_
-3. **Objeto(s) de conhecimento mobilizado(s):** _…_
-4. **Desvio ou erro encontrado + causa técnica:** _…_
-5. **Decisão de ajuste + fonte:** _…_
-6. **Feedback recebido e o que mudei:** _…_
-7. **Próximo passo:** _…_
+1. **Desafio do ciclo (em 1 frase):** Refatorar o código e melhorar a qualidade.
+2. **O que implementei (commits / arquivos / links):** Em 16/11, refatorei o CRUD para guardar os exercícios em uma única variável de texto (`banco`) e validar séries, repetições e carga. Em 27/11, corrigi a confirmação `S`/`s` na remoção. Ambos com auxílio do Claude, em `crud_academia.py`.
+3. **Objeto(s) de conhecimento mobilizado(s):** Refatoração; validação de entrada; variáveis de texto; laço `for`.
+4. **Desvio ou erro encontrado + causa técnica:** Não houve.
+5. **Decisão de ajuste + fonte:** Unificar a validação em um só trecho, para reduzir código repetido. Fonte: auxílio de IA.
+6. **Feedback recebido e o que mudei:** Não houve. A revisão por pares nº 2 não foi realizada.
+7. **Próximo passo:** Implementar a busca por nome.
 
 ### 🧩 CAMPO 05 — Registro de Revisão por Pares (revisão nº 2)
 
-| | |
-|---|---|
-| **Autor do CRUD revisado** | _nome_ |
-| **Repositório revisado** | _link_ |
-| **Revisor** | _seu nome_ |
-| **Ciclo / data** | _Ciclo 12 · 11/11_ |
-
-**5a. AVANÇO DO PROCESSO DE REVISÃO:**
-
-| ETAPA DO PROCESSO | RESPONSÁVEL | PRAZO | STATUS | DESVIO / JUSTIFICATIVA |
-|---|---|---|---|---|
-| 1. _…_ | Revisor / Autor | _DD/MM_ | ☐ Concluída ☐ Em andamento ☐ Com desvio | _…_ |
-| 2. _…_ | Revisor / Autor | _DD/MM_ | ☐ Concluída ☐ Em andamento ☐ Com desvio | _…_ |
-| 3. _…_ | Revisor / Autor | _DD/MM_ | ☐ Concluída ☐ Em andamento ☐ Com desvio | _…_ |
-| 4. _…_ | Revisor / Autor | _DD/MM_ | ☐ Concluída ☐ Em andamento ☐ Com desvio | _…_ |
-| 5. _…_ | Revisor / Autor | _DD/MM_ | ☐ Concluída ☐ Em andamento ☐ Com desvio | _…_ |
-
-**5b. ANÁLISE DE INSUMOS E CRITÉRIOS DE QUALIDADE:**
-
-| RECURSO | QTDE PLANEJADA | QTDE UTILIZADA | VARIAÇÃO | JUSTIFICATIVA TÉCNICA |
-|---|---|---|---|---|
-| _…_ | _…_ | _…_ | _…_ | _…_ |
-| _…_ | _…_ | _…_ | _…_ | _…_ |
-| _…_ | _…_ | _…_ | _…_ | _…_ |
-
-**5c. CONTROLE DE QUALIDADE:**
-- **Critério ou norma técnica:** _…_
-- **A solução atende?** ☐ Sim ☐ Parcialmente ☐ Não
-
-**5d. GESTÃO DE RISCOS:**
-- **Risco:** _…_
-- **Estratégia de mitigação:** _…_
-
-**5e. RASTREABILIDADE DAS DECISÕES TÉCNICAS — COM VÍNCULO AO CONTEÚDO:**
-
-| DATA | DECISÃO TÉCNICA | RESP. | OBJETO DE CONHECIMENTO MOBILIZADO | FUNDAMENTAÇÃO / REFERÊNCIA |
-|---|---|---|---|---|
-| _DD/MM/AA_ | _…_ | _…_ | _…_ | _…_ |
-| _DD/MM/AA_ | _…_ | _…_ | _…_ | _…_ |
-| _DD/MM/AA_ | _…_ | _…_ | _…_ | _…_ |
-| _DD/MM/AA_ | _…_ | _…_ | _…_ | _…_ |
-| _DD/MM/AA_ | _…_ | _…_ | _…_ | _…_ |
+> **Revisão não realizada.** A revisão do Ciclo 12 não foi feita no prazo, por indisponibilidade da minha dupla de revisão no período. Registro com atraso, em 26/11.
 
 ### 🧩 CAMPO 07 — Evolução conceitual
 *AV Qualis — Grupo 3 | Individual | Quinta 26/11, 23h59*
 
 *Evidência rastreável de aprendizagem entre o início e o encerramento do ciclo AFP.*
 
-**7a. O que eu pensava no início do ciclo (com base no Campo 01 — registrar a hipótese inicial e os objetos de conhecimento que achava conhecer):**
+**7a. O que eu pensava no início do ciclo:**
 
-> _…_
+> No Campo 01, eu achava que as falhas vinham da falta de verificação dos dados digitados. Listei laços (`while` e `for`), condicionais e `input`/`print` como o que eu precisava dominar.
 
-**7b. O que aprendi — conceitos, princípios ou relações técnicas que não dominava no início e que agora consigo explicar com precisão (mínimo 3 objetos de conhecimento):**
+**7b. O que aprendi:**
 
-| OBJETO DE CONHECIMENTO | O QUE EU NÃO DOMINAVA | O QUE APRENDI E CONSIGO DEMONSTRAR | EVIDÊNCIA (campo do Logbook onde aparece) |
+| OBJETO DE CONHECIMENTO | O QUE EU NÃO DOMINAVA | O QUE APRENDI E CONSIGO DEMONSTRAR | EVIDÊNCIA |
 |---|---|---|---|
-| _…_ | _…_ | _…_ | _…_ |
-| _…_ | _…_ | _…_ | _…_ |
-| _…_ | _…_ | _…_ | _…_ |
+| Tipos de dados e conversão | Não sabia tratar dado incorreto | O `input` devolve texto; valido antes de converter | Campos 03 e 04, Ciclo 02 |
+| `else` e `elif` | Confundia os dois | `elif` testa uma nova condição; `else` cobre o resto | Ciclo 04 |
+| Commit | Subia o código manualmente | Uso commit para enviar ao GitHub | Ciclo 01 |
 
-**7c. Conceitos que precisei corrigir ao longo do ciclo — onde eu estava equivocado e o que o corrigiu (Fechamento Teórico, pesquisa, Peer Review, arguição):**
+**7c. Conceitos que precisei corrigir:**
 
-1. **Equívoco:** _…_ — **Correção:** _…_
-   **O que corrigiu:** _…_
-2. **Equívoco:** _…_ — **Correção:** _…_
-   **O que corrigiu:** _…_
+1. **Equívoco:** achar que subir o código manualmente era o caminho — **Correção:** usar commit.
+   **O que corrigiu:** videoaula e Claude Code.
+2. **Equívoco:** achar que `else` e `elif` eram a mesma coisa — **Correção:** o `elif` testa uma nova condição e o `else` não.
+   **O que corrigiu:** aulas do professor.
 
-**7d. Transferência — como este aprendizado se aplica a um contexto diferente do problema trabalhado (ao menos 1 exemplo concreto da área de formação):**
+**7d. Transferência:**
 
-> _…_
+> A mesma validação de entrada serve em qualquer formulário, como cadastro de clientes ou login.
 
-**7e. Avaliação honesta do próprio percurso — o que ainda não domino e preciso aprofundar após este ciclo:**
+**7e. Avaliação honesta do próprio percurso:**
 
-> _…_
+> Ainda não domino busca por nome, funções e recursividade. Vou aprofundar nesses três.
 
----
 
 # 🏁 DEFESA TÉCNICA — quarta 18/11
 
