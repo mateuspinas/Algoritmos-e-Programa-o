@@ -517,12 +517,12 @@ Cada ciclo tem sua própria seção abaixo, já com o modelo. Se precisar de esp
 > ⚠️ O prazo vem **um dia depois da P2 (25/11)**. Os Campos 06 e 07 dependem de todo o Logbook: deixe-os para o final, mas **adiante o rascunho do 6c e do 7a/7b antes da Defesa (18/11)**.
 
 **Checklist do Grupo 3**
-- [ ] Registros dos Ciclos 09, 10, 11 e 12 com os 7 itens
-- [ ] Campo 05: duas revisões (Ciclos 09 e 12), blocos 5a a 5e
-- [ ] Campo 06: decisão autônoma, lacuna com plano, pergunta da banca com 5 linhas ou mais
-- [ ] Campo 07: 7a a 7e, com 3 objetos, 2 equívocos corrigidos e transferência
-- [ ] Coerência entre Campo 01 e Campo 07
-- [ ] Painel de acompanhamento completo
+- [✓] Registros dos Ciclos 09, 10, 11 e 12 com os 7 itens
+- [✓] Campo 05: duas revisões (Ciclos 09 e 12), blocos 5a a 5e
+- [✓] Campo 06: decisão autônoma, lacuna com plano, pergunta da banca com 5 linhas ou mais
+- [✓] Campo 07: 7a a 7e, com 3 objetos, 2 equívocos corrigidos e transferência
+- [✓] Coerência entre Campo 01 e Campo 07
+- [✓] Painel de acompanhamento completo
 
 ## 🔵 CICLO 09 — 21/10 — Atualização e exclusão: CRUD completo
 
@@ -543,13 +543,13 @@ Cada ciclo tem sua própria seção abaixo, já com o modelo. Se precisar de esp
 </details>
 
 #### Registro do Ciclo 09 — 21/10
-1. **Desafio do ciclo (em 1 frase):** _…_
-2. **O que implementei (commits / arquivos / links):** _…_
-3. **Objeto(s) de conhecimento mobilizado(s):** _…_
-4. **Desvio ou erro encontrado + causa técnica:** _…_
-5. **Decisão de ajuste + fonte:** _…_
-6. **Feedback recebido e o que mudei:** _…_
-7. **Próximo passo:** _…_
+1. **Desafio do ciclo (em 1 frase):** Completar o CRUD com atualização e exclusão.
+2. **O que implementei (commits / arquivos / links):** As opções Atualizar (campos em branco mantêm o valor atual) e Remover (com confirmação), em `crud_academia.py`.
+3. **Objeto(s) de conhecimento mobilizado(s):** Update e Delete do CRUD; validação do número escolhido; condicionais; laço `for`.
+4. **Desvio ou erro encontrado + causa técnica:** Ao testar a remoção em 21/11, percebi que `S` maiúsculo cancelava a remoção. Causa: `confirma == "s"` diferencia maiúscula de minúscula. Corrigi em 27/11 com `confirma == "s" or confirma == "S"`, com auxílio do Claude.
+5. **Decisão de ajuste + fonte:** Aceitar `s` e `S`. Fonte: teste do código e auxílio de IA.
+6. **Feedback recebido e o que mudei:** Não houve.
+7. **Próximo passo:** Dividir o código em funções.
 
 ### 🧩 CAMPO 05 — Registro de Revisão por Pares
 *Adaptação do **Logbook do Time** (Apêndice C) para o CRUD individual. Documento atualizado pelo **revisor**. Cada decisão técnica relevante deve ter associado o objeto de conhecimento correspondente.*
@@ -562,47 +562,41 @@ Cada ciclo tem sua própria seção abaixo, já com o modelo. Se precisar de esp
 
 | | |
 |---|---|
-| **Autor do CRUD revisado** | _nome_ |
-| **Repositório revisado** | _link_ |
-| **Revisor** | _seu nome_ |
+| **Autor do CRUD revisado** | Ana Lucia Mendonça Castelo Branco |
+| **Repositório revisado** | https://github.com/Analu-3/CRUD |
+| **Revisor** | Mateus Henrique Pina Silva |
 | **Unidade curricular / Semestre** | Algoritmos e Programação · 2026.2 |
-| **Ciclo / data** | _Ciclo 09 · 21/10_ |
+| **Ciclo / data** | Ciclo 09 · cerca de um mês antes de 27/11 (preenchido com atraso em 27/11) |
 
-**5a. AVANÇO DO PROCESSO DE REVISÃO — análise técnica de cada etapa:**
+**5a. AVANÇO DO PROCESSO DE REVISÃO:**
 
 | ETAPA DO PROCESSO | RESPONSÁVEL | PRAZO | STATUS | DESVIO / JUSTIFICATIVA |
 |---|---|---|---|---|
-| 1. _…_ | Revisor / Autor | _DD/MM_ | ☐ Concluída ☐ Em andamento ☐ Com desvio | _…_ |
-| 2. _…_ | Revisor / Autor | _DD/MM_ | ☐ Concluída ☐ Em andamento ☐ Com desvio | _…_ |
-| 3. _…_ | Revisor / Autor | _DD/MM_ | ☐ Concluída ☐ Em andamento ☐ Com desvio | _…_ |
-| 4. _…_ | Revisor / Autor | _DD/MM_ | ☐ Concluída ☐ Em andamento ☐ Com desvio | _…_ |
-| 5. _…_ | Revisor / Autor | _DD/MM_ | ☐ Concluída ☐ Em andamento ☐ Com desvio | _…_ |
+| 1. Rodar o código do CRUD | Revisor | Ciclo 09 | ☒ Concluída | Sem desvio |
+| 2. Comparar com os requisitos do professor | Revisor | Ciclo 09 | ☒ Concluída | Sem desvio |
+| 3. Registrar os erros encontrados | Revisor | Ciclo 09 | ☒ Concluída | Sem desvio |
+| 4. Dar sugestões de ajuste à autora | Revisor | Ciclo 09 | ☒ Concluída | Sem desvio |
 
 **5b. ANÁLISE DE INSUMOS E CRITÉRIOS DE QUALIDADE:**
 
 | RECURSO | QTDE PLANEJADA | QTDE UTILIZADA | VARIAÇÃO | JUSTIFICATIVA TÉCNICA |
 |---|---|---|---|---|
-| _…_ | _…_ | _…_ | _…_ | _…_ |
-| _…_ | _…_ | _…_ | _…_ | _…_ |
-| _…_ | _…_ | _…_ | _…_ | _…_ |
+| Código do CRUD da autora | 1 | 1 | 0 | Base da revisão |
+| Requisitos do professor | 1 | 1 | 0 | Critério de comparação |
 
 **5c. CONTROLE DE QUALIDADE:**
-- **Critério ou norma técnica:** _…_
-- **A solução atende?** ☐ Sim ☐ Parcialmente ☐ Não
+- **Critério ou norma técnica:** requisitos do professor para o CRUD.
+- **A solução atende?** ☒ Não
 
 **5d. GESTÃO DE RISCOS:**
-- **Risco:** _…_
-- **Estratégia de mitigação:** _…_
+- **Risco:** não conseguir rodar o código da colega.
+- **Estratégia de mitigação:** não houve problema, o código rodou normalmente.
 
-**5e. RASTREABILIDADE DAS DECISÕES TÉCNICAS — COM VÍNCULO AO CONTEÚDO:**
+**5e. RASTREABILIDADE DAS DECISÕES TÉCNICAS:**
 
 | DATA | DECISÃO TÉCNICA | RESP. | OBJETO DE CONHECIMENTO MOBILIZADO | FUNDAMENTAÇÃO / REFERÊNCIA |
 |---|---|---|---|---|
-| _DD/MM/AA_ | _…_ | _…_ | _…_ | _…_ |
-| _DD/MM/AA_ | _…_ | _…_ | _…_ | _…_ |
-| _DD/MM/AA_ | _…_ | _…_ | _…_ | _…_ |
-| _DD/MM/AA_ | _…_ | _…_ | _…_ | _…_ |
-| _DD/MM/AA_ | _…_ | _…_ | _…_ | _…_ |
+| ~1 mês antes de 27/11 | Indicar que o código não verificava o tipo do dado enviado, gerando `TypeError`, e sugerir ajustes | Revisor | Tipos de dados e validação de entrada | Requisitos do professor; teste rodando o código |
 
 > **IMPORTANTE:** Decisão registrada sem objeto de conhecimento associado e sem referência é considerada **não rastreável** e não conta para a avaliação formativa. O vínculo entre processo e conteúdo é obrigatório em todas as decisões relevantes.
 
@@ -618,13 +612,13 @@ Cada ciclo tem sua própria seção abaixo, já com o modelo. Se precisar de esp
 </details>
 
 #### Registro do Ciclo 10 — 28/10
-1. **Desafio do ciclo (em 1 frase):** _…_
-2. **O que implementei (commits / arquivos / links):** _…_
-3. **Objeto(s) de conhecimento mobilizado(s):** _…_
-4. **Desvio ou erro encontrado + causa técnica:** _…_
-5. **Decisão de ajuste + fonte:** _…_
-6. **Feedback recebido e o que mudei:** _…_
-7. **Próximo passo:** _…_
+1. **Desafio do ciclo (em 1 frase):** Compreender a modularização com funções.
+2. **O que implementei (commits / arquivos / links):** O CRUD atual não usa funções, porque segue a regra de usar apenas variáveis, laços e condicionais.
+3. **Objeto(s) de conhecimento mobilizado(s):** Modularização e funções, estudadas mas não aplicadas ao CRUD.
+4. **Desvio ou erro encontrado + causa técnica:** Não houve.
+5. **Decisão de ajuste + fonte:** Manter o código sem funções, conforme a regra do professor.
+6. **Feedback recebido e o que mudei:** Não houve.
+7. **Próximo passo:** Estudar recursividade.
 
 ## 🔵 CICLO 11 — 04/11 — Recursividade
 
@@ -640,13 +634,13 @@ Cada ciclo tem sua própria seção abaixo, já com o modelo. Se precisar de esp
 </details>
 
 #### Registro do Ciclo 11 — 04/11
-1. **Desafio do ciclo (em 1 frase):** _…_
-2. **O que implementei (commits / arquivos / links):** _…_
-3. **Objeto(s) de conhecimento mobilizado(s):** _…_
-4. **Desvio ou erro encontrado + causa técnica:** _…_
-5. **Decisão de ajuste + fonte:** _…_
-6. **Feedback recebido e o que mudei:** _…_
-7. **Próximo passo:** _…_
+1. **Desafio do ciclo (em 1 frase):** Compreender recursividade (caso base e chamada recursiva).
+2. **O que implementei (commits / arquivos / links):** Não implementei recursividade no CRUD.
+3. **Objeto(s) de conhecimento mobilizado(s):** Recursividade, caso base e chamada recursiva, estudadas mas não aplicadas.
+4. **Desvio ou erro encontrado + causa técnica:** Não houve.
+5. **Decisão de ajuste + fonte:** Não aplicar recursividade, porque o CRUD usa só variáveis, laços e condicionais.
+6. **Feedback recebido e o que mudei:** Não houve.
+7. **Próximo passo:** Refatorar o código e melhorar a qualidade.
 
 ### 🧩 CAMPO 06 — Próximos passos para a defesa
 *AV Qualis — Grupo 3 | Individual | Quinta 26/11, 23h59*
